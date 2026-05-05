@@ -1,0 +1,192 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\CAR\\CARCerime\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{290CF518-2DC4-4716-BCE1-8742017511CB}|CARCerime.csproj|c:\\users\\classtime.pc_6_213_18\\desktop\\car\\carcerime\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{290CF518-2DC4-4716-BCE1-8742017511CB}|CARCerime.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{290CF518-2DC4-4716-BCE1-8742017511CB}|CARCerime.csproj|c:\\users\\classtime.pc_6_213_18\\desktop\\car\\carcerime\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{290CF518-2DC4-4716-BCE1-8742017511CB}|CARCerime.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{290CF518-2DC4-4716-BCE1-8742017511CB}|CARCerime.csproj|c:\\users\\classtime.pc_6_213_18\\desktop\\car\\carcerime\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{290CF518-2DC4-4716-BCE1-8742017511CB}|CARCerime.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{290CF518-2DC4-4716-BCE1-8742017511CB}|CARCerime.csproj|c:\\users\\classtime.pc_6_213_18\\desktop\\car\\carcerime\\views\\car\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{290CF518-2DC4-4716-BCE1-8742017511CB}|CARCerime.csproj|solutionrelative:views\\car\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{290CF518-2DC4-4716-BCE1-8742017511CB}|CARCerime.csproj|c:\\users\\classtime.pc_6_213_18\\desktop\\car\\carcerime\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{290CF518-2DC4-4716-BCE1-8742017511CB}|CARCerime.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{290CF518-2DC4-4716-BCE1-8742017511CB}|CARCerime.csproj|c:\\users\\classtime.pc_6_213_18\\desktop\\car\\carcerime\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{290CF518-2DC4-4716-BCE1-8742017511CB}|CARCerime.csproj|solutionrelative:models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{290CF518-2DC4-4716-BCE1-8742017511CB}|CARCerime.csproj|c:\\users\\classtime.pc_6_213_18\\desktop\\car\\carcerime\\controllers\\carcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{290CF518-2DC4-4716-BCE1-8742017511CB}|CARCerime.csproj|solutionrelative:controllers\\carcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{290CF518-2DC4-4716-BCE1-8742017511CB}|CARCerime.csproj|c:\\users\\classtime.pc_6_213_18\\desktop\\car\\carcerime\\models\\fine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{290CF518-2DC4-4716-BCE1-8742017511CB}|CARCerime.csproj|solutionrelative:models\\fine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{290CF518-2DC4-4716-BCE1-8742017511CB}|CARCerime.csproj|c:\\users\\classtime.pc_6_213_18\\desktop\\car\\carcerime\\models\\violation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{290CF518-2DC4-4716-BCE1-8742017511CB}|CARCerime.csproj|solutionrelative:models\\violation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\CAR\\CARCerime\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\CAR\\CARCerime\\Views\\_ViewImports.cshtml*",
+              "RelativeToolTip": "Views\\_ViewImports.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-05T09:29:52.452Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\CAR\\CARCerime\\Views\\Car\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Car\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\CAR\\CARCerime\\Views\\Car\\Index.cshtml*",
+              "RelativeToolTip": "Views\\Car\\Index.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-05T09:15:56.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\CAR\\CARCerime\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\CAR\\CARCerime\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-05T09:02:26.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\CAR\\CARCerime\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\CAR\\CARCerime\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T08:48:56.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\CAR\\CARCerime\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\CAR\\CARCerime\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAwAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T08:46:13.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CarController.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\CAR\\CARCerime\\Controllers\\CarController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CarController.cs",
+              "ToolTip": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\CAR\\CARCerime\\Controllers\\CarController.cs*",
+              "RelativeToolTip": "Controllers\\CarController.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T09:13:52.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Violation.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\CAR\\CARCerime\\Models\\Violation.cs",
+              "RelativeDocumentMoniker": "Models\\Violation.cs",
+              "ToolTip": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\CAR\\CARCerime\\Models\\Violation.cs",
+              "RelativeToolTip": "Models\\Violation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T08:52:57.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Fine.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\CAR\\CARCerime\\Models\\Fine.cs",
+              "RelativeDocumentMoniker": "Models\\Fine.cs",
+              "ToolTip": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\CAR\\CARCerime\\Models\\Fine.cs",
+              "RelativeToolTip": "Models\\Fine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T08:52:34.109Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "FloatingWindowState": {
+        "Id": "90f45346-2d17-4bc3-bf08-65fcd333c0ed",
+        "Display": 0,
+        "X": 1220,
+        "Y": 91,
+        "Width": 1704,
+        "Height": 792,
+        "WindowState": 0
+      },
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Car.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\CAR\\CARCerime\\Models\\Car.cs",
+              "RelativeDocumentMoniker": "Models\\Car.cs",
+              "ToolTip": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\CAR\\CARCerime\\Models\\Car.cs*",
+              "RelativeToolTip": "Models\\Car.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T08:50:07.814Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
